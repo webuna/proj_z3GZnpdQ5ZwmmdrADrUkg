@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tester — small things, made well</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="#" class="brand">
+      <span class="brand-mark">●</span>
+      <span>Tester</span>
+    </a>
+    <nav class="site-nav">
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-button" id="cartBtn" aria-label="Open cart">
+      <span class="cart-icon">🛍</span>
+      <span>Cart</span>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">New arrivals · Spring drop</p>
+      <h1>Small things,<br/>made well.</h1>
+      <p class="lede">A handful of carefully picked goods for everyday delight. Free shipping over $40.</p>
+      <a href="#shop" class="btn btn-primary">Shop the collection</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+  </section>
+
+  <section class="shop" id="shop">
+    <div class="section-head">
+      <h2>The collection</h2>
+      <p class="muted">Six little favorites, in stock and ready to ship.</p>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div>
+        <h2>About Tester</h2>
+        <p>We're a tiny shop run out of a sunny corner studio. Every product is chosen for the way it feels in the hand and how long it'll last on the shelf.</p>
+      </div>
+      <ul class="perks">
+        <li><strong>Free shipping</strong><span>On orders over $40</span></li>
+        <li><strong>30-day returns</strong><span>No questions asked</span></li>
+        <li><strong>Friendly support</strong><span>We reply within a day</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="contact">
+    <div>
+      <p class="brand">
+        <span class="brand-mark">●</span>
+        <span>Tester</span>
+      </p>
+      <p class="muted">hello@tester.shop · © 2026 Tester Co.</p>
+    </div>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#about">About</a>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+    </nav>
+  </footer>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-head">
+      <h3>Your cart</h3>
+      <button class="icon-btn" id="closeCart" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
